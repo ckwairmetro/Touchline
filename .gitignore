@@ -1,0 +1,24 @@
+# .NET and local build products
+bin/
+obj/
+.vs/
+*.user
+publish/
+dist/
+mutation-copy/
+build-*/
+TestResults/
+.DS_Store
+__pycache__/
+
+# Game files and working data
+*.fm
+*.fmf
+/*.exe
+/re/
+/calibration/
+/artifacts/
+/design/
+/docs/*.md
+/.github/FUNDING.yml
+/.github/release-notes.md
